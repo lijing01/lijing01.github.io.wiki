@@ -1,13 +1,14 @@
-- [http://www.androidweekly.cn/](http://www.androidweekly.cn/ "Android开发技术周报")
-- [http://blog.csdn.net/guolin_blog](http://blog.csdn.net/guolin_blog "郭霖的专栏")
-- [http://blog.csdn.net/lmj623565791](http://blog.csdn.net/lmj623565791 "鸿洋_")
-- [http://www.trinea.cn/](http://www.trinea.cn/ "Trinea")[http://blog.daimajia.com/](http://blog.daimajia.com/ "代码家")
-- [http://angeldevil.me/](http://angeldevil.me/ "AngelDevil")
-- [http://blog.isming.me/](http://blog.isming.me/ "Sam")
-- [http://hukai.me/](http://hukai.me/ "胡凯")
-- [http://blog.csdn.net/aigestudio](http://blog.csdn.net/aigestudio "AigeStudio")
-- [http://blog.csdn.net/luoshengyang](http://blog.csdn.net/luoshengyang "老罗的Android之旅")
-- [http://blog.csdn.net/wwj_748](http://blog.csdn.net/wwj_748 "巫_1曲待续")
-- [http://stormzhang.com/](http://stormzhang.com/ "StormZhang")
-- [http://coderrobin.com/](http://coderrobin.com/ "Coder Robin")
-- [http://zmywly8866.github.io/](http://zmywly8866.github.io/ "张明云")
+- [http://www.androidweekly.cn/](http://www.androidweekly.cn/ "Android开发技术周报") Android开发技术周报
+- [http://blog.csdn.net/guolin_blog](http://blog.csdn.net/guolin_blog "郭霖的专栏") 郭霖的专栏
+- [http://blog.csdn.net/lmj623565791](http://blog.csdn.net/lmj623565791 "鸿洋_") 鸿洋_
+- [http://www.trinea.cn/](http://www.trinea.cn/ "Trinea") Trinea
+- [http://blog.daimajia.com/](http://blog.daimajia.com/ "代码家") 代码家
+- [http://angeldevil.me/](http://angeldevil.me/ "AngelDevil") AngelDevil
+- [http://blog.isming.me/](http://blog.isming.me/ "Sam") Sam
+- [http://hukai.me/](http://hukai.me/ "胡凯") 胡凯
+- [http://blog.csdn.net/aigestudio](http://blog.csdn.net/aigestudio "AigeStudio") AigeStudio
+- [http://blog.csdn.net/luoshengyang](http://blog.csdn.net/luoshengyang "老罗的Android之旅") 老罗的Android之旅
+- [http://blog.csdn.net/wwj_748](http://blog.csdn.net/wwj_748 "巫_1曲待续") 巫_1曲待续
+- [http://stormzhang.com/](http://stormzhang.com/ "StormZhang") StormZhang
+- [http://coderrobin.com/](http://coderrobin.com/ "Coder Robin") Coder Robin
+- [http://zmywly8866.github.io/](http://zmywly8866.github.io/ "张明云") 张明云
